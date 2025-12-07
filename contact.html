@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <nav>
+        <h2 class="logo">Cancer Awareness</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="contact-section">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name" required />
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required />
+
+            <label>Message:</label>
+            <textarea placeholder="Write your message" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="successMsg" class="hidden">Thank you! Your message has been recorded.</p>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
